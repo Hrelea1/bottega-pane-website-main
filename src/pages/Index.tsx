@@ -114,7 +114,7 @@ const Index = () => {
           <div className="flex flex-wrap gap-4">
             <a href="#specialitati">
               <Button size="lg" className="bg-gold text-gold-foreground hover:bg-gold/90 shadow-warm">
-                Descoperă dolci-le noastre
+                Descoperă meniul nostru
               </Button>
             </a>
             <a href="#vizita">
